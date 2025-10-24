@@ -1,0 +1,29 @@
+{
+  "todolist": [
+    {
+      "id": "bc7d207b-1e4d-6af2-be3d-e70a413e47f8",
+      "task": "Doing Homework",
+      "complete": true
+    },
+    {
+      "id": "db7f1d1b-4849-02a4-f779-5fcbd12e4a69",
+      "task": "Cleaning room",
+      "complete": false
+    },
+    {
+      "id": "425a5950-6950-644e-6451-d695fa5108cd",
+      "task": "Washing Shoes",
+      "complete": false
+    },
+    {
+      "id": "3f1314a8-2299-f2b3-2fd1-617d0f03993f",
+      "task": "Learning Mern Stack",
+      "complete": true
+    },
+    {
+      "id": "d6399227-12b4-ad8f-3308-df58c465b277",
+      "task": "Practice English",
+      "complete": true
+    }
+  ]
+}
